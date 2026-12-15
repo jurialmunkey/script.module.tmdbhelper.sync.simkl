@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: de_DE\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#32000"
+msgid "SIMKL account"
+msgstr "SIMKL-Konto"
+
+msgctxt "#32003"
+msgid "Connect SIMKL account"
+msgstr "SIMKL-Konto verbinden"
+
+msgctxt "#32004"
+msgid "Disconnect SIMKL account"
+msgstr "SIMKL-Konto trennen"
+
+msgctxt "#32005"
+msgid "Configure TMDbHelper sync"
+msgstr "TMDbHelper-Synchronisierung konfigurieren"
